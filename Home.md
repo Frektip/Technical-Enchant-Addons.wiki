@@ -13,5 +13,5 @@ However, if you have some knowledge in Minecraft's commands, you can even create
   - How to make it work with the grindstone disenchant system
 
 * Addon enchantments list
-  - Spawner touch
+  - [Spawner touch](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#spawner-touch)
 
