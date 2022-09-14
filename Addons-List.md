@@ -15,10 +15,10 @@ This enchantment is for the fishing rod ONLY. It is an average enchantment, mean
 
 This enchantment let you obtain spawner eggs! For this you need to release your fishing rod and catch an entity. If this is done, the entity will display some particles and sounds for you to wait. After a while you will notice some flame particles below your target, you have a very short time to take off the fishing bobber from the entity kill it and obtain an spawner egg.
 
-Level 1: Has a 30 seconds cooldown per use
-Level 2: Has a 20 seconds cooldown per use
-Level 3: Has a 15 seconds cooldown per use
-Level 3: Has a 15 seconds cooldown and gives you two spawner eggs per use
+- Level 1: Has a 30 seconds cooldown per use
+- Level 2: Has a 20 seconds cooldown per use
+- Level 3: Has a 15 seconds cooldown per use
+- Level 3: Has a 15 seconds cooldown and gives you two spawner eggs per use
 
 
 Download it [here](https://www.dropbox.com/s/eqzqehhmk500rs3/teplusad_pull.zip?dl=1)
