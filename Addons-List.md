@@ -18,7 +18,7 @@ This enchantment let you obtain spawner eggs! For this you need to release your 
 - Level 1: Has a 30 seconds cooldown per use
 - Level 2: Has a 20 seconds cooldown per use
 - Level 3: Has a 15 seconds cooldown per use
-- Level 3: Has a 15 seconds cooldown and gives you two spawner eggs per use
+- Level 4: Has a 15 seconds cooldown and gives you two spawner eggs per use
 
 
 Download it [here](https://www.dropbox.com/s/eqzqehhmk500rs3/teplusad_pull.zip?dl=1)
