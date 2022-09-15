@@ -14,4 +14,5 @@ However, if you have some knowledge in Minecraft's commands, you can even create
 
 * Addon enchantments list
   - [Spawner touch](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#spawner-touch)
+  - [Pull](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#pull)
 
