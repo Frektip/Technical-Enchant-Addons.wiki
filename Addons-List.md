@@ -13,7 +13,7 @@ _Has IV levels in total_
 
 This enchantment is for the fishing rod ONLY. It is an average enchantment, meaning that you at least need a Tier 2 enchanting setup and +20 levels. You can only get until at level III with the enchanting table though.
 
-This enchantment let you obtain spawner eggs! For this you need to release your fishing rod and catch an entity. If this is done, the entity will display some particles and sounds for you to wait. After a while you will notice some flame particles below your target, you have a very short time to take off the fishing bobber from the entity kill it and obtain an spawner egg.
+This enchantment let you obtain spawner eggs! For this you need to release your fishing rod and catch an entity. If this is done, the entity will display some particles and sounds for you to wait. After a while you will notice some flame particles below your target, you have a very short time to take off the fishing bobber from the entity kill it and obtain a spawner egg.
 
 - Level 1: Has a 30 seconds cooldown per use
 - Level 2: Has a 20 seconds cooldown per use
