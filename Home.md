@@ -6,9 +6,10 @@ However, if you have some knowledge in Minecraft's commands, you can even create
 
 ## Index
 
+_(sorry if this isn't updated, but addons are still in heavy development, I'll update it when I feel confident enough)_
+
 * The template file
 
-(sorry if this isn't updated, but addons are still in heavy development, I'll update it when I feel confident enough)
   - General things that you need to know
   - How to make your enchantment appear in the enchanting table
   - How to make it compatible with the Technical Anvil
