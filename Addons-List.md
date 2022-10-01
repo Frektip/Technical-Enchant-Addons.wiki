@@ -4,7 +4,7 @@ This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning th
 
 When you break an spawner with this pickaxe, it will drop the spawner with small description of the entity that it contains. You need to know that each time you break an spawner, this action **won't** give you any xp in return
 
-Download it [here](https://www.dropbox.com/s/fgh47ka3o9git6t/teplusad_spawner_touch.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/qusty1s0mb0ijd3/teplus_spawner_touch_addon.zip?dl=0)
 
 
 # Pull
@@ -21,4 +21,4 @@ This enchantment let you obtain spawner eggs! For this you need to release your 
 - Level 4: Has a 15 seconds cooldown and gives you two spawner eggs per use
 
 
-Download it [here](https://www.dropbox.com/s/5rs5nt5gifd4wt0/teplusad_pull.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/fetoxinozfmeuim/teplus_pull_addon.zip?dl=1)
