@@ -18,8 +18,8 @@ _(sorry if this isn't updated, but addons are still in heavy development, I'll u
 * Addon enchantments list
   - [Spawner touch](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#spawner-touch)
   - [Pull](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#pull)
-  - [Relocation]()
-  - [Compact]()
-  - [Expertise]()
-  - [Uncover]()
+  - [Relocation](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#relocation)
+  - [Compact](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#compact)
+  - [Expertise](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#expertise)
+  - [Uncover](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#expertise)
 
