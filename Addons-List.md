@@ -78,4 +78,4 @@ The chances to get a treasure increases by 0.03% per each level. It may not soun
 
 Each time you uncover a treasure your shovel will lose more durability than usual and it will lose more durability if the enchantment level increses, so always keep an eye on your shovel.
 
-Download it [here](https://www.dropbox.com/s/5j8uwea8ramxmvv/teplus_compact_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/y6d5sgacozsr3tr/teplus_uncover_addon.zip?dl=1)
