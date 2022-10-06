@@ -38,7 +38,9 @@ Download it [here](https://www.dropbox.com/s/gleaxxcv7i6b4gv/teplus_relocation_a
 # Compact
 
 _Has IV levels in total_
+
 _Incompatible with Mining+ or Vein Miner_
+
 _Idea by Jaro_
 
 This enchantment is for the pickaxe ONLY. It is an average enchantment, meaning that you at least need a Tier 2 enchanting setup and +20 levels.
@@ -54,6 +56,7 @@ Download it [here](https://www.dropbox.com/s/5j8uwea8ramxmvv/teplus_compact_addo
 # Expertise
 
 _Has IV levels in total_
+
 _Idea by Jaro and Dash_
 
 This enchantment is for the pickaxe ONLY. It is an average enchantment, meaning that you at least need a Tier 2 enchanting setup and +20 levels.
@@ -64,6 +67,7 @@ Download it [here](https://www.dropbox.com/s/g4g386ljzic2w8b/teplus_expertise_ad
 
 # Uncover
 _Has IV levels in total_
+
 _Idea by Mineking_Top_
 
 This enchantment is for the shovel ONLY. It is a low enchantment, meaning that you at least need a Tier 1 enchanting setup and +10 levels.
