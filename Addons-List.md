@@ -22,3 +22,16 @@ This enchantment let you obtain spawner eggs! For this you need to release your 
 
 
 Download it [here](https://www.dropbox.com/s/fetoxinozfmeuim/teplus_pull_addon.zip?dl=1)
+
+# Relocation
+
+_Has V levels in total_
+
+This enchantment is for the spyglass ONLY. It is a low enchantment, meaning that you at least need a Tier 1 enchanting setup and +10 levels.
+
+When using the spyglass you will need to wait a bit to teleport to the location you're facing at. There will be a message each time you try to use it, as weel as some particles that would help you to target to your destination. If you see a blue particle that means that you're gonna land in a solid block.
+
+- Level 1: Has a 9 seconds cooldown and teleport you up to 20 blocks
+- Level 1: Has a 9 seconds cooldown and teleport you up to 20 blocks
+
+Download it [here](https://www.dropbox.com/s/qusty1s0mb0ijd3/teplus_spawner_touch_addon.zip?dl=0)
