@@ -4,7 +4,7 @@ This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning th
 
 When you break an spawner with this pickaxe, it will drop the spawner with small description of the entity that it contains. You need to know that each time you break an spawner, this action **won't** give you any xp in return
 
-Download it [here](https://www.dropbox.com/s/qusty1s0mb0ijd3/teplus_spawner_touch_addon.zip?dl=0)
+Download it [here](https://www.dropbox.com/s/qusty1s0mb0ijd3/teplus_spawner_touch_addon.zip?dl=1)
 
 
 # Pull
@@ -31,7 +31,47 @@ This enchantment is for the spyglass ONLY. It is a low enchantment, meaning that
 
 When using the spyglass you will need to wait a bit to teleport to the location you're facing at. There will be a message each time you try to use it, as weel as some particles that would help you to target to your destination. If you see a blue particle that means that you're gonna land in a solid block.
 
-- Level 1: Has a 9 seconds cooldown and teleport you up to 20 blocks
-- Level 1: Has a 9 seconds cooldown and teleport you up to 20 blocks
+For each level you the cooldown will get reduced by 1 second and the teleportation range will get increased by 20 blocks. The default stats for level 1 is 9 seconds cooldown and 20 block range.
 
-Download it [here](https://www.dropbox.com/s/qusty1s0mb0ijd3/teplus_spawner_touch_addon.zip?dl=0)
+Download it [here](https://www.dropbox.com/s/gleaxxcv7i6b4gv/teplus_relocation_addon.zip?dl=1)
+
+# Compact
+
+_Has IV levels in total_
+_Incompatible with Mining+ or Vein Miner_
+_Idea by Jaro_
+
+This enchantment is for the pickaxe ONLY. It is an average enchantment, meaning that you at least need a Tier 2 enchanting setup and +20 levels.
+
+Each time you mine an ore, there is a chance to turn the mined ore into a full ore block. Meaning that if you mine an emerald ore, it can turn into a full emeral block! Enchantments such as Fortune, Silk Touch or Auto-Smelt can work alongside with this enchantment.
+
+By default this enchantment don't work with diamond or ancient debris but you can change that by checking the (config) in the reload message.
+
+For each level increases the chances of getting a full ore block by 2%
+
+Download it [here](https://www.dropbox.com/s/5j8uwea8ramxmvv/teplus_compact_addon.zip?dl=1)
+
+# Expertise
+
+_Has IV levels in total_
+_Idea by Jaro and Dash_
+
+This enchantment is for the pickaxe ONLY. It is an average enchantment, meaning that you at least need a Tier 2 enchanting setup and +20 levels.
+
+Each time you mine an ore, there is a chance to get experience orbs as a bonus! The xp amount increases with each level and the chances to trigger it increases by 4% for each level.
+
+Download it [here](https://www.dropbox.com/s/g4g386ljzic2w8b/teplus_expertise_addon.zip?dl=1)
+
+# Uncover
+_Has IV levels in total_
+_Idea by Mineking_Top_
+
+This enchantment is for the shovel ONLY. It is a low enchantment, meaning that you at least need a Tier 1 enchanting setup and +10 levels.
+
+Each time you mine with this shovel there is a really small chance to uncover a treasure as a reward. When this happens you need to wait a bit for the summoned chest to open and then enjoy the rewards! The loot-table can give you variated loot from common to legendary loot; there is some loot that is exclusive for a certain biome, so good luck.
+
+The chances to get a treasure increases by 0.03% per each level. It may not sound like much, but if you had a good shovel you can get quite some big amounts of loot.
+
+Each time you uncover a treasure your shovel will lose more durability than usual and it will lose more durability if the enchantment level increses, so always keep an eye on your shovel.
+
+Download it [here](https://www.dropbox.com/s/5j8uwea8ramxmvv/teplus_compact_addon.zip?dl=1)
