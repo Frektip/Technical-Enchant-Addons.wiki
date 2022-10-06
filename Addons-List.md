@@ -1,3 +1,8 @@
+
+Yo can get any enchanted book from any addon by using in-game chat: `/function tepad_<enchantment_name>/give/<enchantment>`
+
+***
+
 # Spawner Touch
 
 This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning that you at least need a Tier 3 enchanting setup and +30 levels.
