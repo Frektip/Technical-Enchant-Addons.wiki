@@ -38,7 +38,7 @@ When using the spyglass you will need to wait a bit to teleport to the location 
 
 For each level you the cooldown will get reduced by 1 second and the teleportation range will get increased by 20 blocks. The default stats for level 1 is 9 seconds cooldown and 20 block range.
 
-Download it [here](https://www.dropbox.com/s/gleaxxcv7i6b4gv/teplus_relocation_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/yv6qx4959oys3lq/teplus_relocation_addon.zip?dl=1)
 
 # Compact
 
