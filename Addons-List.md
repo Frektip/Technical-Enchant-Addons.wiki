@@ -93,10 +93,12 @@ _Incompatible with Relocation_
 
 _Idea by Jasdan_
 
-This enchantment is for the spyglass ONLY. It is a low enchantment, meaning that you at least need a Tier 1 enchanting setup and +10 levels.
+This enchantment is for the spyglass ONLY. It is a strong enchantment, meaning that you at least need a Tier 3 enchanting setup and +30 levels.
 
-When using the spyglass you will need to wait a bit to teleport to the location you're facing at. There will be a message each time you try to use it, as weel as some particles that would help you to target to your destination. If you see a blue particle that means that you're gonna land in a solid block.
+When using the spyglass you will be able to shoot a powerful beam that will generate fire. The beam becomes stronger overtime lasting 9 seconds in total. There beam color as well as some particles and sounds will let you know when the beam stage has increased.
 
-For each level you the cooldown will get reduced by 1 second and the teleportation range will get increased by 20 blocks. The default stats for level 1 is 9 seconds cooldown and 20 block range.
+- Stage 1: 25 block range
+- Stage 2: 50 block range + the fire last longer
+- Stage 3: 100 block range + the fire las longer + if you stop using the spyglass you will trigger an small explosion to the last point you saw
 
 Download it [here](https://www.dropbox.com/s/sucymzeszamgviq/teplus_heat_vision_addon.zip?dl=1)
