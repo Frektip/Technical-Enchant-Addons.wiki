@@ -103,4 +103,4 @@ When using the spyglass you will be able to shoot a powerful beam that will gene
 
 There is an extra bonus at stage 3; if you stop using the spyglass you will trigger an small explosion to the last point you saw.
 
-Download it [here](https://www.dropbox.com/s/sucymzeszamgviq/teplus_heat_vision_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/8o4bx6mz6ooh3p8/teplus_heat_vision_addon.zip?dl=1)
