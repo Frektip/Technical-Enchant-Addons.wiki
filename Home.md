@@ -22,4 +22,5 @@ _(sorry if this isn't updated, but addons are still in heavy development, I'll u
   - [Compact](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#compact)
   - [Expertise](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#expertise)
   - [Uncover](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#expertise)
+  - [Heat Vision](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#)
 
