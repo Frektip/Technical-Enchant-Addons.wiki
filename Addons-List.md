@@ -98,8 +98,8 @@ This enchantment is for the spyglass ONLY. It is a strong enchantment, meaning t
 When using the spyglass you will be able to shoot a powerful beam that will generate fire. The beam becomes stronger overtime lasting 9 seconds in total. There beam color as well as some particles and sounds will let you know when the beam stage has increased.
 
 - Stage 1: 25 block range
-- Stage 2: 50 block range + 1% to generate blue fire
-- Stage 3: 100 block range + 2% to generate blue fire + fire last longer
+- Stage 2: 50 block range + 5% to generate blue fire
+- Stage 3: 100 block range + 10% to generate blue fire + fire last longer
 
 There is an extra bonus at stage 3; if you stop using the spyglass you will trigger an small explosion to the last point you saw.
 
