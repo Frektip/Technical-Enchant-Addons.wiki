@@ -32,13 +32,15 @@ Download it [here](https://www.dropbox.com/s/fetoxinozfmeuim/teplus_pull_addon.z
 
 _Has V levels in total_
 
+_Incompatible with Heat Vision_
+
 This enchantment is for the spyglass ONLY. It is a low enchantment, meaning that you at least need a Tier 1 enchanting setup and +10 levels.
 
 When using the spyglass you will need to wait a bit to teleport to the location you're facing at. There will be a message each time you try to use it, as weel as some particles that would help you to target to your destination. If you see a blue particle that means that you're gonna land in a solid block.
 
 For each level you the cooldown will get reduced by 1 second and the teleportation range will get increased by 20 blocks. The default stats for level 1 is 9 seconds cooldown and 20 block range.
 
-Download it [here](https://www.dropbox.com/s/yv6qx4959oys3lq/teplus_relocation_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/852eljqkwx1663a/teplus_relocation_addon.zip?dl=1)
 
 # Compact
 
@@ -84,3 +86,17 @@ The chances to get a treasure increases by 0.03% per each level. It may not soun
 Each time you uncover a treasure your shovel will lose more durability than usual and it will lose more durability if the enchantment level increses, so always keep an eye on your shovel.
 
 Download it [here](https://www.dropbox.com/s/y6d5sgacozsr3tr/teplus_uncover_addon.zip?dl=1)
+
+# Heat Vision
+
+_Incompatible with Relocation_
+
+_Idea by Jasdan_
+
+This enchantment is for the spyglass ONLY. It is a low enchantment, meaning that you at least need a Tier 1 enchanting setup and +10 levels.
+
+When using the spyglass you will need to wait a bit to teleport to the location you're facing at. There will be a message each time you try to use it, as weel as some particles that would help you to target to your destination. If you see a blue particle that means that you're gonna land in a solid block.
+
+For each level you the cooldown will get reduced by 1 second and the teleportation range will get increased by 20 blocks. The default stats for level 1 is 9 seconds cooldown and 20 block range.
+
+Download it [here](https://www.dropbox.com/s/sucymzeszamgviq/teplus_heat_vision_addon.zip?dl=1)
