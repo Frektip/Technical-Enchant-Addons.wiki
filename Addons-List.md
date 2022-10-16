@@ -9,7 +9,7 @@ This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning th
 
 When you break an spawner with this pickaxe, it will drop the spawner with small description of the entity that it contains. You need to know that each time you break an spawner, this action **won't** give you any xp in return
 
-Download it [here](https://www.dropbox.com/s/qusty1s0mb0ijd3/teplus_spawner_touch_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/eu78ca1kik1z9y4/teplus_spawner_touch_addon.zip?dl=1)
 
 
 # Pull
@@ -26,7 +26,7 @@ This enchantment let you obtain spawner eggs! For this you need to release your 
 - Level 4: Has a 15 seconds cooldown and gives you two spawner eggs per use
 
 
-Download it [here](https://www.dropbox.com/s/fetoxinozfmeuim/teplus_pull_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/4gwqmozynpgy053/teplus_pull_addon.zip?dl=1)
 
 # Relocation
 
@@ -40,7 +40,7 @@ When using the spyglass you will need to wait a bit to teleport to the location 
 
 For each level you the cooldown will get reduced by 1 second and the teleportation range will get increased by 20 blocks. The default stats for level 1 is 9 seconds cooldown and 20 block range.
 
-Download it [here](https://www.dropbox.com/s/852eljqkwx1663a/teplus_relocation_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/iwa7g5wjvq7dxyp/teplus_relocation_addon.zip?dl=1)
 
 # Compact
 
@@ -58,7 +58,7 @@ By default this enchantment don't work with diamond or ancient debris but you ca
 
 For each level increases the chances of getting a full ore block by 2%
 
-Download it [here](https://www.dropbox.com/s/5j8uwea8ramxmvv/teplus_compact_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/7rl8kgzjy454hny/teplus_compact_addon.zip?dl=1)
 
 # Expertise
 
@@ -70,7 +70,7 @@ This enchantment is for the pickaxe ONLY. It is an average enchantment, meaning 
 
 Each time you mine an ore, there is a chance to get experience orbs as a bonus! The xp amount increases with each level and the chances to trigger it increases by 4% for each level.
 
-Download it [here](https://www.dropbox.com/s/g4g386ljzic2w8b/teplus_expertise_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/v5g7f33uhweywm0/teplus_expertise_addon.zip?dl=1)
 
 # Uncover
 _Has IV levels in total_
@@ -85,7 +85,7 @@ The chances to get a treasure increases by 0.03% per each level. It may not soun
 
 Each time you uncover a treasure your shovel will lose more durability than usual and it will lose more durability if the enchantment level increses, so always keep an eye on your shovel.
 
-Download it [here](https://www.dropbox.com/s/y6d5sgacozsr3tr/teplus_uncover_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/2f3y85oc9orli0x/teplus_uncover_addon.zip?dl=1)
 
 # Heat Vision
 
@@ -103,4 +103,4 @@ When using the spyglass you will be able to shoot a powerful beam that will gene
 
 There is an extra bonus at stage 3; if you stop using the spyglass you will trigger an small explosion to the last point you saw.
 
-Download it [here](https://www.dropbox.com/s/8o4bx6mz6ooh3p8/teplus_heat_vision_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/igdpr2pdhejei86/teplus_heat_vision_addon.zip?dl=1)
