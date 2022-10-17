@@ -46,7 +46,7 @@ Download it [here](https://www.dropbox.com/s/iwa7g5wjvq7dxyp/teplus_relocation_a
 
 _Has IV levels in total_
 
-_Incompatible with Mining+ or Vein Miner_
+_Incompatible with Silk Touch, Mining+ or Vein Miner_
 
 _Idea by Jaro_
 
@@ -58,7 +58,7 @@ By default this enchantment don't work with diamond or ancient debris but you ca
 
 For each level increases the chances of getting a full ore block by 2%
 
-Download it [here](https://www.dropbox.com/s/7rl8kgzjy454hny/teplus_compact_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/1d767nbgdq0vz6j/teplus_compact_addon.zip?dl=1)
 
 # Expertise
 
