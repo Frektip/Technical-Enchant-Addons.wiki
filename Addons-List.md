@@ -58,7 +58,7 @@ By default this enchantment don't work with diamond or ancient debris but you ca
 
 For each level increases the chances of getting a full ore block by 2%
 
-Download it [here](https://www.dropbox.com/s/1d767nbgdq0vz6j/teplus_compact_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/bvdldti8sg67rzr/teplus_compact_addon.zip?dl=1)
 
 # Expertise
 
@@ -70,7 +70,7 @@ This enchantment is for the pickaxe ONLY. It is an average enchantment, meaning 
 
 Each time you mine an ore, there is a chance to get experience orbs as a bonus! The xp amount increases with each level and the chances to trigger it increases by 4% for each level.
 
-Download it [here](https://www.dropbox.com/s/v5g7f33uhweywm0/teplus_expertise_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/w840y7r0uzxtvsd/teplus_expertise_addon.zip?dl=1)
 
 # Uncover
 _Has IV levels in total_
@@ -85,7 +85,7 @@ The chances to get a treasure increases by 0.03% per each level. It may not soun
 
 Each time you uncover a treasure your shovel will lose more durability than usual and it will lose more durability if the enchantment level increses, so always keep an eye on your shovel.
 
-Download it [here](https://www.dropbox.com/s/2f3y85oc9orli0x/teplus_uncover_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/hsy0hxbw1c6nu6z/teplus_uncover_addon.zip?dl=1)
 
 # Heat Vision
 
