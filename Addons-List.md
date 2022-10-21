@@ -104,3 +104,15 @@ When using the spyglass you will be able to shoot a powerful beam that will gene
 There is an extra bonus at stage 3; if you stop using the spyglass you will trigger an small explosion to the last point you saw.
 
 Download it [here](https://www.dropbox.com/s/igdpr2pdhejei86/teplus_heat_vision_addon.zip?dl=1)
+
+# Heat Vision
+
+_Incompatible with Relocation_
+
+_Made by Master Oogway_
+
+This enchantment is for the boots ONLY. It is a strong enchantment, meaning that you at least need a Tier 3 enchanting setup and +30 levels.
+
+When you fall into the void with the boots you come up at the surface again. It has no Cooldown meaning you are completely safe from dying in The Void but be carefull in the nether, you might come up at the roof...
+
+Download it [here](https://www.dropbox.com/s/19t42q9cw9nenmw/teplus_anti_void_addon.zip?dl=1)
