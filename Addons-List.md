@@ -105,9 +105,7 @@ There is an extra bonus at stage 3; if you stop using the spyglass you will trig
 
 Download it [here](https://www.dropbox.com/s/igdpr2pdhejei86/teplus_heat_vision_addon.zip?dl=1)
 
-# Heat Vision
-
-_Incompatible with Relocation_
+# Anti Void
 
 _Made by Master Oogway_
 
