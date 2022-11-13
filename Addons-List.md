@@ -1,5 +1,14 @@
 
-Yo can get any enchanted book from any addon by using in-game chat: `/function tepad_<enchantment_name>/give/<enchantment>`
+You can get any enchanted book from any addon by using in-game chat: `/function tepad_<enchantment_name>/give/<enchantment>`
+
+***
+# ADDON COLLECTION PACK
+
+This is a datapack that contains many TE+ Addons all at once! The main commands follow the format: `/function tepad_collection/`
+
+If you wish to have make your Addon be Implemented in this collection contact Frektip thourgh Discord
+
+[DOWNLOAD](https://www.dropbox.com/s/5goerqr459wdrmj/technical-enchant-addon-collection.zip?dl=1)
 
 ***
 
@@ -26,7 +35,7 @@ This enchantment let you obtain spawner eggs! For this you need to release your 
 - Level 4: Has a 15 seconds cooldown and gives you two spawner eggs per use
 
 
-Download it [here](hhttps://www.dropbox.com/s/s30kwhfy47jy18d/teplus_pull_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/s30kwhfy47jy18d/teplus_pull_addon.zip?dl=1)
 
 # Relocation
 
