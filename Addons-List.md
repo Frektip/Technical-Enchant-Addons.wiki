@@ -8,7 +8,7 @@ This is a datapack that contains many TE+ Addons all at once! The main commands 
 
 If you wish to have make your Addon be Implemented in this collection contact Frektip through Discord
 
-[DOWNLOAD](https://www.dropbox.com/s/5goerqr459wdrmj/technical-enchant-addon-collection.zip?dl=1)
+[DOWNLOAD](https://www.dropbox.com/s/d1eogqi1x6yi55h/technical-enchant-addon-collection.zip?dl=1)
 
 ***
 
@@ -114,12 +114,15 @@ There is an extra bonus at stage 3; if you stop using the spyglass you will trig
 
 Download it [here](https://www.dropbox.com/s/0v922es744m9p1n/teplus_heat_vision_addon.zip?dl=1)
 
-# Anti Void - (Currently Outdated for TE+ v7.3.0)
+# Voidless - (Currently Outdated for TE+ v7.3.0)
 
 _Made by Master Oogway_
+_Idea by soupalicious and FARBOD_
 
 This enchantment is for the boots ONLY. It is a strong enchantment, meaning that you at least need a Tier 3 enchanting setup and +30 levels.
 
 When you fall into the void with the boots you come up at the surface again. It has no Cooldown meaning you are completely safe from dying in The Void but be carefull in the nether, you might come up at the roof...
 
-Download it [here](https://www.dropbox.com/s/19t42q9cw9nenmw/teplus_anti_void_addon.zip?dl=1)
+Each time it triggers, your boots will loose 14 durability, the damage decreases per enchantment level (needs op)
+
+Download it [here](https://www.dropbox.com/s/uauswgvb03u06r9/teplus_voidless_addon.zip?dl=1)
