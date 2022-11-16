@@ -114,7 +114,7 @@ There is an extra bonus at stage 3; if you stop using the spyglass you will trig
 
 Download it [here](https://www.dropbox.com/s/0v922es744m9p1n/teplus_heat_vision_addon.zip?dl=1)
 
-# Voidless - (Currently Outdated for TE+ v7.3.0)
+# Voidless
 
 _Made by Master Oogway_
 _Idea by soupalicious and FARBOD_
