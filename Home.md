@@ -23,5 +23,5 @@ _(sorry if this isn't updated, but addons are still in heavy development, I'll u
   - [Expertise](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#expertise)
   - [Uncover](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#expertise)
   - [Heat Vision](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#heat-vision)
-  - [Voidless](https://www.dropbox.com/s/d1eogqi1x6yi55h/technical-enchant-addon-collection.zip?dl=0)
+  - [Voidless](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#voidless)
 
