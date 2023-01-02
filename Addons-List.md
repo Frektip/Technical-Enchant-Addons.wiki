@@ -12,7 +12,7 @@ If you wish to have make your Addon be Implemented in this collection contact Fr
 
 ***
 
-# Spawner Touch
+# Spawner Touch (1.19.2)
 
 This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning that you at least need a Tier 3 enchanting setup and +30 levels.
 
