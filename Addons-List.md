@@ -12,13 +12,15 @@ If you wish to have make your Addon be Implemented in this collection contact Fr
 
 ***
 
-# Spawner Touch (1.19.2)
+# Spawner Touch
 
 This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning that you at least need a Tier 3 enchanting setup and +30 levels.
 
 When you break an spawner with this pickaxe, it will drop the spawner with small description of the entity that it contains. You need to know that each time you break an spawner, this action **won't** give you any xp in return
 
-Download it [here](https://www.dropbox.com/s/z5gva65xxq9mjg0/teplus_spawner_touch_addon.zip?dl=1)
+1.19.3+ Download it [soon]
+
+1.19.2 or less Download it [here](https://www.dropbox.com/s/z5gva65xxq9mjg0/teplus_spawner_touch_addon.zip?dl=1)
 
 
 # Pull
