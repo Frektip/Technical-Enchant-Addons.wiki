@@ -18,9 +18,7 @@ This enchantment is for the pickaxe ONLY. It is a strong enchantment, meaning th
 
 When you break an spawner with this pickaxe, it will drop the spawner with small description of the entity that it contains. You need to know that each time you break an spawner, this action **won't** give you any xp in return
 
-1.19.3+ Download it [soon]
-
-1.19.2 or less Download it [here](https://www.dropbox.com/s/z5gva65xxq9mjg0/teplus_spawner_touch_addon.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/z5gva65xxq9mjg0/teplus_spawner_touch_addon.zip?dl=1)
 
 
 # Pull
