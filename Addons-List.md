@@ -127,3 +127,15 @@ When you fall into the void with the boots you come up at the surface again. It 
 Each time it triggers, your boots will loose 14 durability, the damage decreases per enchantment level (needs op)
 
 Download it [here](https://www.dropbox.com/s/uauswgvb03u06r9/teplus_voidless_addon.zip?dl=1)
+
+# Withering
+
+_Incompatible with Fireball Wave and Shock Fangs_
+
+_Idea by Kiler__v69_
+
+This enchantment is for the crossbow ONLY. It is an average enchantment, meaning that you need at least a Tier 2 enchanting setup and +20 levels.
+
+Each time you shot an arrow, you have a chance to convert it into a wither skull! Each level increases the chances by 10%
+
+Download it [here](https://www.dropbox.com/s/mifsuliq4srhwy3/technical-enchant-v7-3-1_1.19.zip?dl=1)
