@@ -138,4 +138,4 @@ This enchantment is for the crossbow ONLY. It is an average enchantment, meaning
 
 Each time you shot an arrow, you have a chance to convert it into a wither skull! Each level increases the chances by 10%
 
-Download it [here](https://www.dropbox.com/s/mifsuliq4srhwy3/technical-enchant-v7-3-1_1.19.zip?dl=1)
+Download it [here](https://www.dropbox.com/s/wv6takk3p3cq0pg/teplus_withering_addon.zip?dl=1)
