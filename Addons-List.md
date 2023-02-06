@@ -127,3 +127,19 @@ _Idea by Kiler__v69_
 This enchantment is for the crossbow ONLY. It is an average enchantment, meaning that you need at least a Tier 2 enchanting setup and +20 levels.
 
 Each time you shot an arrow, you have a chance to convert it into a wither skull! Each level increases the chances by 10%
+
+
+# Frostbite
+
+_Incompatible with Posion Aspect and Fire Aspect_
+
+_Has II levels in total_
+
+This enchantment is for the sword ONLY. It is a low enchantment, meaning that you need at least a Tier 1 enchanting setup and +10 levels.
+
+After you hit a mob several times, you will enase it inside an ice trap for a shot period of time!
+
+- Level 1: Hit a mob 5 times to trigger, the effect last 1,2 seconds
+- Level 2: Hit a mob 3 times to trigger, the effect last 2,4 seconds
+
+
