@@ -25,4 +25,5 @@ _(sorry if this isn't updated, but addons are still in heavy development, I'll u
   - [Heat Vision](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#heat-vision)
   - [Voidless](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#voidless)
   - [Withering](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#withering)
+  - [Frostbite](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#frostbite)
 
