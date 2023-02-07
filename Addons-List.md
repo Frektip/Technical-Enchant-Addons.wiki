@@ -137,7 +137,7 @@ _Has II levels in total_
 
 This enchantment is for the sword ONLY. It is a low enchantment, meaning that you need at least a Tier 1 enchanting setup and +10 levels.
 
-After you hit a mob several times, you will enase it inside an ice trap for a shot period of time!
+After you hit a mob several times, you will encase it inside an ice trap for a short period of time!
 
 - Level 1: Hit a mob 5 times to trigger, the effect last 1,2 seconds
 - Level 2: Hit a mob 3 times to trigger, the effect last 2,4 seconds
