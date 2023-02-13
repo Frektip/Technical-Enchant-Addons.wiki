@@ -4,7 +4,7 @@ You can get any enchanted book from any addon by using in-game chat: `/function 
 ***
 # ADDON COLLECTION PACK
 
-This is a datapack that contains many TE+ Addons all at once! The main commands follow the format: `/function tepad_collection/`
+This is a datapack that contains many TE+ Addons all at once! Currently, Wave 1 of addons is complete
 
 If you wish to have make your Addon be Implemented in this collection contact Frektip through Discord
 
