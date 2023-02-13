@@ -8,7 +8,7 @@ This is a datapack that contains many TE+ Addons all at once! Currently, Wave 1 
 
 If you wish to have make your Addon be Implemented in this collection contact Frektip through Discord
 
-[DOWNLOAD](https://www.dropbox.com/s/d1eogqi1x6yi55h/technical-enchant-addon-collection.zip?dl=1)
+[DOWNLOAD](https://modrinth.com/datapack/technical-enchant%2B-addons/versions)
 
 ***
 
