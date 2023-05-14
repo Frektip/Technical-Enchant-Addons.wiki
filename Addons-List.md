@@ -148,6 +148,8 @@ After you hit a mob several times, you will encase it inside an ice trap for a s
 
 _Incompatible with Posion Aspect, Fire Aspect and Frostbite_
 
+_Idea by Ziromanean and Jaro_
+
 _Has III levels in total_
 
 This enchantment is for the sword and trident ONLY. It is a low enchantment, meaning that you need at least a Tier 1 enchanting setup and +10 levels.
