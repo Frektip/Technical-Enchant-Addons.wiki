@@ -131,7 +131,7 @@ Each time you shot an arrow, you have a chance to convert it into a wither skull
 
 # Frostbite
 
-_Incompatible with Posion Aspect and Fire Aspect_
+_Incompatible with Posion Aspect, Fire Aspect and Bleeding_
 
 _Has II levels in total_
 
@@ -143,3 +143,25 @@ After you hit a mob several times, you will encase it inside an ice trap for a s
 - Level 2: Hit a mob 3 times to trigger, the effect last 2,4 seconds
 
 
+
+# Bleeding
+
+_Incompatible with Posion Aspect, Fire Aspect and Frostbite_
+
+_Has III levels in total_
+
+This enchantment is for the sword and trident ONLY. It is a low enchantment, meaning that you need at least a Tier 1 enchanting setup and +10 levels.
+
+Every time you hit a mob, it will start to "bleed", meaning that it will take damage every time it moves (unless it is sneaking). You need to know that there is a time punishment to use the enchantment effect again and during that period your attack damage will get reduced by 3.
+
+- Level 1: Punishment Time: 5 sec ;  Bleed Damage:  1 heart   ;  Effect Time: 3 sec
+- Level 2: Punishment Time: 5 sec ;  Bleed Damage:  1 heart   ;  Effect Time: 5 sec
+- Level 3: Punishment Time: 7 sec ;  Bleed Damage:  2 hearts   ;  Effect Time: 5 sec
+
+If you increase the enchantment levels with commands, it is as it follows:
+
+-- Every odd number add + 4 seconds of punishment to the player
+
+-- Every even number add + 2 seconds to the effect
+
+-- Every 3 Levels add + 1 damage
