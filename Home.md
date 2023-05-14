@@ -27,5 +27,6 @@ _(sorry if this isn't updated, but addons are still in heavy development, I'll u
   - [Withering](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#withering)
   - [Frostbite](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#frostbite)
 
+
   - [Bleeding](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#bleeding)
 
