@@ -29,4 +29,5 @@ _(sorry if this isn't updated, but addons are still in heavy development, I'll u
 
 
   - [Bleeding](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#bleeding)
+  - [Typhoon](https://github.com/Frektip/Technical-Enchant-Addons/wiki/Addons-List#typhoon)
 
