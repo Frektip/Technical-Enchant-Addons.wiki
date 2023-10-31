@@ -167,3 +167,20 @@ If you increase the enchantment levels with commands, it is as it follows:
 -- Every even number add + 2 seconds to the effect
 
 -- Every 3 Levels add + 1 damage
+
+
+
+# Typhoon
+
+_Incompatible with Riptide and Waterjet_
+
+_Has II levels in total_
+
+This enchantment is for the trident ONLY. It is an average enchantment, meaning that you need at least a Tier 2 enchanting setup and +20 levels.
+
+Throw your trident and if it lands or hits something it will generate a small swirl that damage anything that is inside it except its owner (you).
+
+- Level 1: Trident durability:  -3 on average   ;  Effect Time: 5 sec
+- Level 2: Trident durability:  -5 on average   ;  Effect Time: 7 sec
+
+As you can see each level increases de item durability damage and effect time by +2. The same applyies if you increase it's level with commands
